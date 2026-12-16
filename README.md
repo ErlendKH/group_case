@@ -29,7 +29,7 @@ Create a music recommendation app with the following basic usage:
   - App and models hosted on Azure/Foundry
     - Tentatively including scaffolding for local or non-Azure hosts
 - Songs
-  - Sourced from [Audius](https://audius.co/)
+  - Songs sourced from [laion/laion-audio-xl]/[laion/laion-audio-xl-embeddings]
   - Backend stores per-song embeddings and metadata
 - "Nudges" ("darker", "slower" etc.):
   - Specified in natural language or using built-in buttons/sliders
@@ -54,7 +54,8 @@ Create a music recommendation app with the following basic usage:
 ### Feature Priorities
 
 #### Must have:
-- Choose a starting song from an indexed Audius catalogue
+- Choose a starting song from an indexed catalogue based on
+  [laion/laion-audio-xl]/[laion/laion-audio-xl-embeddings]
 - Nudge the current song using buttons and get a similar song
 - Play the song in the app
 
@@ -69,3 +70,7 @@ Create a music recommendation app with the following basic usage:
 - Native-like cross-platform app
 - Local or non-Azure hosts
 - CD with GitHub Actions
+
+
+[laion/laion-audio-xl]: https://huggingface.co/datasets/laion/laion-audio-xl
+[laion/laion-audio-xl-embeddings]: https://huggingface.co/datasets/laion/laion-audio-xl-embeddings
